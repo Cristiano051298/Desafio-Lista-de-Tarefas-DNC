@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+     <!-- importando o css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <h1>Board de Tarefas</h1>
+        <section id="formulario">
+            <form id="createTodoSection">
+                <input 
+                    type="text" 
+                    id="tarefa" 
+                    name="description" 
+                    class="input-description"
+                    placeholder="Nome da Tarefa"
+                    aria-label= "Nome da Tarefa"
+                    required>
+                    <!-- primeiro quadro de texto -->
+                <input 
+                    type="text"
+                    id="etiqueta"
+                    name="complement"
+                    class="input-complemet"
+                    placeholder="Etiqueta"
+                    aria-label="Etiqueta"
+                    required>
+                    <!-- segundo quadro de texto -->
+                <button
+                    id="adicionarTarefa"
+                    class="add-task-btn"
+                    aria-label="Cadastrar Tarefa"
+                    type="submit"
+                >+</button> <!-- botão de adicionar task -->
+            </form>
+        <section class="seçaodetarefas">
+            <ul id="tarefas">
+                <li id="listadeTarefas">
+                    <!-- tarefas -->
+                </li>
+            </ul>
+        </section>
+        <footer>
+            <button onclick="removeDoneTasks()" class="removerTarefasConcluidas">
+                Remover Tarefas Concluidas
+            </button>
+            <p id="contador"></p>
+        </footer>
+    </main>
+        <!-- importando o javascript -->
+    <script src="index.js"> defer</script> 
+</body>
